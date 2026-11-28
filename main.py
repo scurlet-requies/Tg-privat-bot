@@ -15,7 +15,7 @@ from aiogram.client.default import DefaultBotProperties
 
 # ====================== НАСТРОЙКИ ======================
 
-BOT_TOKEN = "8734049745:AAHZdyyUX4Zigta0Qh2jnLKpQxTyCAr9Iy8"
+BOT_TOKEN = "8734049745:AAFQTLuJBvZU9JMTAB6nxh0mjfqlAs0E3LI"
 ADMIN_IDS = [9066058099]
 
 # =====================================================
